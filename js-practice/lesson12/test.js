@@ -1,1 +1,1 @@
-const myTestVariable = 'Hello';
+const myTestVariable = ' Hello ';
